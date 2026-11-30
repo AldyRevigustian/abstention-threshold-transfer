@@ -1,0 +1,7 @@
+arm,label,coverage,diff,lo,hi,inside frontier range,verdict
+prev_mixture,"prevalence, point estimate",0.5968405749428913,23.0,-99.025,344.0,False,OFF-CURVE (extrapolated)
+prev_oracle,"prevalence, true pi_T",0.5869453520221046,24.0,-110.15329501282446,364.02499999999986,False,OFF-CURVE (extrapolated)
+prev_guaranteed,"prevalence, CP lower bound",0.4459043495684325,38.2409490094758,-93.39733617319094,152.45106920191725,True,not separable
+cov_anchor,coverage-anchored,0.4839475822182154,91.21473800803301,-5.8083921981375966,203.7404919399631,True,not separable
+cov_anchor_dkw,"coverage-anchored, DKW slack",0.16024825888080205,66.0,4.0,148.02499999999986,False,OFF-CURVE (extrapolated)
+conservative,conservative maximum,0.43189426942166287,45.690549457774296,-50.43546885289886,128.6672746704705,True,not separable

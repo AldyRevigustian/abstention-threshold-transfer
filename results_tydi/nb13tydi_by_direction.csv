@@ -1,0 +1,9 @@
+direction,arm,n,viol,cvg,rate
+target higher (correction loosens),const_1.0,990,272,0.6261297204037646,0.27474747474747474
+target higher (correction loosens),prev_guaranteed,990,338,0.5774779168093008,0.3414141414141414
+target higher (correction loosens),prev_point,990,575,0.7579406943030512,0.5808080808080808
+target higher (correction loosens),tgt_recal,990,3,0.6890134659465119,0.0030303030303030303
+target lower (correction tightens),const_1.0,990,658,0.5457766719824012,0.6646464646464646
+target lower (correction tightens),prev_guaranteed,990,93,0.31433078232756406,0.09393939393939393
+target lower (correction tightens),prev_point,990,379,0.43584270243787226,0.38282828282828285
+target lower (correction tightens),tgt_recal,990,0,0.4641953102874809,0.0

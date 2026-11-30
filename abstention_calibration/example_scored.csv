@@ -1,0 +1,10 @@
+query,passage,score,answers_question
+Berapa hari cuti tahunan?,"Karyawan tetap berhak atas 12 hari cuti tahunan per tahun.",0.94,yes
+Jam kerja kantor?,"Jam kerja pukul 08.00 sampai 17.00, Senin sampai Jumat.",0.89,yes
+Ada tunjangan transport?,"Tunjangan transportasi sebesar Rp500.000 per bulan.",0.81,yes
+Bagaimana klaim asuransi gigi?,"Asuransi kesehatan mencakup rawat inap dan rawat jalan.",0.76,no
+Prosedur resign?,"Pengunduran diri wajib diberitahukan 30 hari sebelumnya.",0.68,yes
+Boleh WFH?,"Kebijakan kerja fleksibel diatur masing-masing divisi.",0.61,yes
+Berapa bonus tahunan?,"Evaluasi kinerja dilakukan setiap Desember.",0.55,no
+Cuti ayah berapa lama?,"Cuti melahirkan diberikan selama 3 bulan.",0.42,no
+Ada tunjangan pendidikan anak?,"Perusahaan menyediakan program pelatihan internal.",0.23,no

@@ -1,0 +1,4 @@
+condition,queries,answerable,unanswerable,prevalence,passages/query (mean),passages/query (min-max)
+en,20000,10000,10000,0.5,9.97805,1-27
+id_idk,10940,5846,5094,0.5343692870201097,10.0,10-10
+id_miracl,10940,5846,5094,0.5343692870201097,10.0,10-10

@@ -1,0 +1,5 @@
+pool,runs,failures_mean,failures_min,failures_max,breaches_mean,median_ratio_mean
+dev,5,91.0,89,93,147.8,2.2737076648841343
+full,1,131.0,131,131,158.0,1.8848635693215332
+mixed,5,82.0,77,89,143.8,2.372849276500225
+train,5,78.2,76,83,145.2,2.343389994128351

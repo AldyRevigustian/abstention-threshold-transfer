@@ -1,0 +1,9 @@
+model,top passage,queries,n,judged answerable,eta0,CI lo,CI hi
+gemini-3.1-flash-lite,judged,all,1208,370,0.30629139072847683,0.28038146360236305,0.3331478581483517
+gemini-3.1-flash-lite,judged,top score quartile,299,167,0.5585284280936454,0.5002280017636183,0.6156575554675157
+gemini-3.1-flash-lite,unjudged,all,10,5,0.5,0.18708602844739855,0.8129139715526015
+gemini-3.1-flash-lite,unjudged,top score quartile,1,1,1.0,0.025000000000000022,1.0
+gemini-3.5-flash-lite,judged,all,1125,369,0.328,0.3006011596315298,0.3563015503608701
+gemini-3.5-flash-lite,judged,top score quartile,279,162,0.5806451612903226,0.5203508192723901,0.6392078723430452
+gemini-3.5-flash-lite,unjudged,all,10,5,0.5,0.18708602844739855,0.8129139715526015
+gemini-3.5-flash-lite,unjudged,top score quartile,1,1,1.0,0.025000000000000022,1.0

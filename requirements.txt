@@ -1,0 +1,18 @@
+# Analysis scripts
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+tqdm
+# Notebooks (training, scoring, benchmark construction)
+torch
+transformers
+accelerate
+datasets
+huggingface_hub
+pyarrow
+pytrec-eval-terrier
+bm25s
+nltk
+Sastrawi

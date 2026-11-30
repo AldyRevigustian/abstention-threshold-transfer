@@ -1,0 +1,26 @@
+check,paper,reproduced,match
+judge.db rows,10082,10082,True
+"eta0 gemini-3.1-flash-lite miracl, mean over languages",0.307,0.307,True
+"eta0 gemini-3.1-flash-lite miracl, pooled over queries",(not in paper),0.308 (375/1218),True
+"eta0 gemini-3.1-flash-lite tydi, mean over languages",0.024,0.024,True
+"eta0 gemini-3.1-flash-lite tydi, pooled over queries",(not in paper),0.026 (29/1103),True
+"eta0 gemini-3.5-flash-lite miracl, mean over languages",0.326,0.326,True
+"eta0 gemini-3.5-flash-lite miracl, pooled over queries",(not in paper),0.330 (374/1135),True
+"eta0 gemini-3.5-flash-lite tydi, mean over languages",0.042,0.042,True
+"eta0 gemini-3.5-flash-lite tydi, pooled over queries",(not in paper),0.038 (47/1222),True
+FNR gemini-3.1-flash-lite miracl,n/a,0.232,True
+FNR gemini-3.1-flash-lite tydi,about 0.26 (TyDi QA),0.263,True
+FNR gemini-3.5-flash-lite miracl,n/a,0.223,True
+FNR gemini-3.5-flash-lite tydi,about 0.26 (TyDi QA),0.250,True
+per-language FPR vs judge_error_profile CSV,identical,max diff 8.7e-17,True
+AUROC range miracl,0.70 to 0.88,0.70 to 0.88,True
+AUROC range tydi,0.87 to 0.94,0.89 to 0.94,False
+TyDi QA AUROC vs nb3tydi_abstention.csv (B0),identical,max |diff| 1.1e-16; lowest CI_low 0.871 (indonesian),True
+rotation rerun vs nb3miracl_replication.csv,identical,max |diff| 1.0e-16 over 9210 rows,True
+pool variance rerun vs r10_pool_aware_b0.csv,identical,max |diff| 0.0e+00,True
+pool-aware failures miracl B0,"131 [98, 152]","131 [98, 152]",True
+pool-aware failures tydi B0,"115 [76, 146]","115 [76, 146]",True
+median failure ratio miracl,1.88,1.88,True
+median failure ratio tydi,1.96,1.96,True
+paired difference MIRACL minus TyDi QA,"+16 [-33, +68]","+16 [-33, +68]",True
+Cohen's kappa fixed-pool verdicts,0.36,0.36,True

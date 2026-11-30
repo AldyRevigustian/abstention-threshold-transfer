@@ -1,0 +1,7 @@
+comparison,file,arm A,arm B,cells,mean diff,lo,hi,verdict
+oracle prevalence vs frozen,nb10tydi_constant_frontier.csv,prev_oracle,const_1.0,1980,23.57596811555883,-84.71515306122443,126.18163329161442,includes zero
+estimated prevalence vs frozen,nb10tydi_constant_frontier.csv,prev_mixture,const_1.0,1980,22.883208521283752,-63.03906250000002,90.20000000000003,includes zero
+oracle vs estimated prevalence,nb10tydi_constant_frontier.csv,prev_oracle,prev_mixture,1980,0.8184008394447975,-51.562500000000036,58.36734693877543,includes zero
+coverage-anchored vs frozen,nb11tydi_invariance_arms.csv,cov_anchor,const_1.0,1980,-297.2499306323408,-504.7210477941176,-127.53743862520456,excludes zero
+conservative vs frozen,nb11tydi_invariance_arms.csv,conservative,const_1.0,1980,-519.0848817409952,-693.6734693877551,-341.44687500000003,excludes zero
+CP-bounded prevalence vs frozen,nb13tydi_guaranteed_rotation.csv,prev_guaranteed,const_1.0,1980,-504.8298809079013,-814.0171874999999,-231.00000000000006,excludes zero

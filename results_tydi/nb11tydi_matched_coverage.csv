@@ -1,0 +1,5 @@
+arm,coverage,violations,constant frontier at same coverage,delta,verdict,NB10 frontier at same coverage
+prev_mixture,0.5967624370272967,957,940.0,17.0,no better than constant,944.0
+cov_anchor,0.48394758221821543,646,554.785261991967,91.21473800803301,no better than constant,569.2341709778461
+cov_anchor_dkw,0.16024825888080205,73,7.0,66.0,no better than constant,8.0
+conservative,0.4318942694216628,420,374.30945054222536,45.69054945777464,no better than constant,364.26120996302535

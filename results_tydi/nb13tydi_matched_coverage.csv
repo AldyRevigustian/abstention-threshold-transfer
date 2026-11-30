@@ -1,0 +1,4 @@
+arm,coverage,violations,n,constant frontier at same coverage,delta,verdict
+prev_point,0.5968916983704617,954,1980,930.0,24.0,loses
+prev_guaranteed,0.4459043495684325,431,1980,392.7590509905242,38.2409490094758,loses
+tgt_recal,0.5766043881169963,3,1980,894.0845628364668,-891.0845628364668,BEATS constant

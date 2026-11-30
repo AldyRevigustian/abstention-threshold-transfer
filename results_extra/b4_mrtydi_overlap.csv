@@ -1,0 +1,13 @@
+language,tydi queries,miracl queries,mrtydi train topics,tydi in mrtydi train (exact),tydi in mrtydi train (loose),mrtydi dev topics,tydi in mrtydi dev (exact),tydi in mrtydi dev (loose),mrtydi test topics,tydi in mrtydi test (exact),tydi in mrtydi test (loose),miracl in tydi (exact),miracl in tydi (loose)
+english,907,1401,3547,0,0,878,0,0,744,696,696,0,0
+indonesian,1355,1348,4902,0,0,1224,0,0,829,641,641,0,0
+finnish,1813,1356,6561,0,0,1738,0,0,1254,1095,1098,0,0
+swahili,1341,1200,2072,82,83,526,29,30,670,350,354,58,58
+russian,1520,1352,5366,0,0,1375,0,0,995,948,948,0,0
+arabic,934,1374,12377,0,8,3115,0,7,1081,724,724,0,3
+thai,1898,1363,3319,9,9,807,5,5,1190,1019,1019,7,7
+telugu,1719,1469,3880,0,0,983,0,0,646,567,567,0,0
+bengali,254,1420,1713,3,3,440,1,1,111,96,96,3,3
+korean,1515,1066,1295,11,11,303,0,0,421,383,383,8,8
+japanese,1593,1393,3697,0,0,928,0,0,720,686,686,0,0
+all,14849,14742,48729,105,114,12317,35,43,8661,7205,7212,76,79
